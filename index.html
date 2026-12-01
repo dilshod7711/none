@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ikkimiz</title>
+<meta name="description" content="«Ikkimiz» sevgi daftarining telefondagi qismi: birga necha kun, uchrashuv g‘ildiragi, moslik testi, kompliment.">
+<meta name="theme-color" content="#5A1E2A">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBF7F1;--ink:#2A2422;--muted:#8C817A;--line:#E4DAD0;--acc:#7A2E3A;--deep:#5A1E2A;--gold:#C9A96E;--tint:#F3EDE6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Jost,system-ui,sans-serif;font-size:16px;line-height:1.45;min-height:100vh}
+.wrap{max-width:460px;margin:0 auto;padding:22px 18px 60px}
+header{text-align:center;padding:10px 0 18px}
+.logo{width:54px;color:var(--acc)}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:44px;line-height:1}
+.sub{font-family:Caveat,cursive;color:var(--acc);font-size:22px}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:6px 0 22px}
+nav button{border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 4px;font:500 12px Jost;color:var(--ink);cursor:pointer}
+nav button.on{background:var(--deep);color:#F6EFE6;border-color:var(--deep)}
+section{display:none}section.on{display:block}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:28px;line-height:1.1;margin-bottom:6px}
+p.m{color:var(--muted);font-size:14px;margin-bottom:14px}
+label{display:block;font-size:13px;color:var(--acc);margin:12px 0 4px}
+input{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;font:16px Jost;background:var(--bg);color:var(--ink)}
+.btn{display:block;width:100%;margin-top:16px;border:0;border-radius:12px;padding:14px;background:var(--acc);color:#fff;font:500 16px Jost;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--acc);border:1px solid var(--acc)}
+.big{font-family:"Cormorant Garamond",serif;font-size:64px;line-height:1;color:var(--acc);text-align:center;margin-top:14px}
+.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px;text-align:center}
+.row3 div{background:var(--tint);border-radius:12px;padding:10px 4px}.row3 b{display:block;font:600 20px "Cormorant Garamond"}
+.row3 span{font-size:12px;color:var(--muted)}
+canvas.prev{width:100%;border-radius:14px;margin-top:14px;display:none}
+.wheelbox{position:relative;width:100%;aspect-ratio:1;margin:8px 0}
+#wheel{width:100%;height:100%;transition:transform 4.2s cubic-bezier(.17,.67,.12,1)}
+.pointer{position:absolute;left:50%;top:-4px;transform:translateX(-50%);width:0;height:0;border-left:13px solid transparent;border-right:13px solid transparent;border-top:24px solid var(--ink)}
+.res{min-height:70px;text-align:center;font-family:"Cormorant Garamond",serif;font-size:24px;line-height:1.2;margin-top:6px}
+.q{font-family:"Cormorant Garamond",serif;font-size:26px;text-align:center;margin:14px 0}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opts button{border:1px solid var(--line);background:var(--bg);border-radius:14px;padding:18px 8px;font:500 16px Jost;color:var(--ink);cursor:pointer}
+.who{text-align:center;font-size:13px;color:var(--acc);letter-spacing:.2em;text-transform:uppercase}
+.bar{height:4px;background:var(--tint);border-radius:4px;margin-top:14px}.bar i{display:block;height:100%;background:var(--acc);border-radius:4px;width:0;transition:width .3s}
+.komp{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:28px;line-height:1.25;text-align:center;min-height:150px;display:flex;align-items:center;justify-content:center;padding:10px}
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:26px}
+footer a{color:var(--acc)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <svg class="logo" viewBox="0 0 60 44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 40S3.5 29 1.6 17.6C.3 9.8 5.2 3 12.6 3 17 3 20 5.5 22 9.3 24 5.5 27 3 31.4 3c7.4 0 12.3 6.8 11 14.6C40.5 29 22 40 22 40z"/><path d="M38 42s-14.5-8.6-16-17.5c-1-6.1 2.8-11.4 8.6-11.4 3.4 0 5.8 2 7.4 5 1.6-3 4-5 7.4-5 5.8 0 9.6 5.3 8.6 11.4C52.5 33.4 38 42 38 42z"/></svg>
+  <h1>Ikkimiz</h1><div class="sub">daftarning telefondagi qismi</div>
+</header>
+<nav>
+  <button data-k="kun">Necha kun</button><button data-k="gildirak">G‘ildirak</button>
+  <button data-k="test">Test</button><button data-k="kompliment">Kompliment</button>
+</nav>
+
+<section id="kun"><div class="card">
+  <h2>Birga necha kun?</h2><p class="m">Tanishgan kuningizni kiriting. Ma'lumot faqat shu telefonda qoladi.</p>
+  <label>Ismlaringiz</label><input id="ism" placeholder="Madina & Sardor" maxlength="40">
+  <label>Tanishgan kuningiz</label><input id="sana" type="date">
+  <button class="btn" id="hisobla">Hisoblash</button>
+  <div id="natija" style="display:none">
+    <div class="big" id="kunlar">0</div><div style="text-align:center;color:var(--muted)">kun birga</div>
+    <div class="row3"><div><b id="oylar"></b><span>oy</span></div><div><b id="soat"></b><span>soat</span></div><div><b id="keyingi"></b><span id="keyingiL">gacha</span></div></div>
+    <canvas class="prev" id="karta" width="1080" height="1920"></canvas>
+    <button class="btn" id="saqla">Storis uchun kartochkani saqlash</button>
+  </div>
+</div></section>
+
+<section id="gildirak"><div class="card">
+  <h2>Bugun nima qilamiz?</h2><p class="m">G‘ildirakni aylantiring. Chiqqan g‘oyani bugun bajaring va daftarga yozib qo‘ying.</p>
+  <div class="wheelbox"><div class="pointer"></div><svg id="wheel" viewBox="-110 -110 220 220"></svg></div>
+  <div class="res" id="gres"></div>
+  <button class="btn" id="aylantir">Aylantirish</button>
+</div></section>
+
+<section id="test"><div class="card">
+  <h2>Moslik testi</h2><p class="m">Bitta telefonda: avval biringiz 10 ta savolga javob beradi, keyin ikkinchingiz. Bir-biringizning javobini ko‘rmang.</p>
+  <div id="tbox"><button class="btn" id="tstart">Boshlash</button></div>
+</div></section>
+
+<section id="kompliment"><div class="card">
+  <h2>Unga bir so‘z</h2><p class="m">Har bosganda yangi kompliment. Yoqqanini Telegramda yuboring.</p>
+  <div class="komp" id="ktxt"></div>
+  <button class="btn" id="kyangi">Yana bittasi</button>
+  <button class="btn ghost" id="kyubor">Telegramda yuborish</button>
+</div></section>
+
+<footer>«Ikkimiz» sevgi daftari · <a href="https://instagram.com/ikkimiz">@ikkimiz</a></footer>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const store = { get(k){ try { return localStorage.getItem(k) } catch(e){ return null } }, set(k,v){ try { localStorage.setItem(k,v) } catch(e){} } };
+
+// ---- bo‘limlar
+function show(k){ document.querySelectorAll('section').forEach(s=>s.classList.toggle('on', s.id===k));
+  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on', b.dataset.k===k)); }
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{ show(b.dataset.k); history.replaceState(null,'','?k='+b.dataset.k) });
+const params = new URLSearchParams(location.search);
+show(['kun','gildirak','test','kompliment'].includes(params.get('k')) ? params.get('k') : 'kun');
+
+// ---- 1. birga necha kun
+$('#ism').value = store.get('ism') || ''; $('#sana').value = store.get('sana') || '';
+const fmt = n => n.toLocaleString('ru-RU').replace(/,/g,' ');
+function hisobla(){
+  const v = $('#sana').value; if(!v) return;
+  store.set('ism', $('#ism').value); store.set('sana', v);
+  const d0 = new Date(v+'T00:00:00'), now = new Date();
+  const kun = Math.max(0, Math.floor((now - d0) / 864e5));
+  const oy = Math.floor(kun / 30.44), soat = Math.floor((now - d0) / 36e5);
+  const ms = [100,182,200,300,365,500,730,1000,1095,1500,2000,2500,3000,3650,5000];
+  const nx = ms.find(m => m > kun) || (Math.ceil((kun+1)/1000)*1000);
+  $('#kunlar').textContent = fmt(kun); $('#oylar').textContent = fmt(oy); $('#soat').textContent = fmt(soat);
+  $('#keyingi').textContent = fmt(nx - kun); $('#keyingiL').textContent = `kun qoldi: ${nx}-kunga`;
+  $('#natija').style.display = 'block'; karta(kun, soat, $('#ism').value.trim());
+}
+$('#hisobla').onclick = hisobla; if ($('#sana').value) hisobla();
+
+function heartPath(c, x, y, s){ c.beginPath(); c.moveTo(x, y + s*.35);
+  c.bezierCurveTo(x - s*.95, y - s*.25, x - s*.45, y - s*.95, x, y - s*.45);
+  c.bezierCurveTo(x + s*.45, y - s*.95, x + s*.95, y - s*.25, x, y + s*.35); c.closePath(); }
+async function karta(kun, soat, ism){
+  await document.fonts.ready;
+  const c = $('#karta').getContext('2d'); const W = 1080, H = 1920;
+  const g = c.createLinearGradient(0,0,0,H); g.addColorStop(0,'#5A1E2A'); g.addColorStop(1,'#3E1219'); c.fillStyle = g; c.fillRect(0,0,W,H);
+  c.strokeStyle = '#C9A96E'; c.lineWidth = 3; c.strokeRect(60,60,W-120,H-120); c.lineWidth = 1.2; c.strokeRect(78,78,W-156,H-156);
+  c.fillStyle = '#C9A96E'; c.textAlign = 'center';
+  c.font = '500 30px Jost'; c.letterSpacing = '12px'; c.fillText('BIZ BIRGA', W/2, 520);
+  c.letterSpacing = '0px'; c.font = '500 300px "Cormorant Garamond"'; c.fillText(fmt(kun), W/2, 860);
+  c.font = 'italic 500 84px "Cormorant Garamond"'; c.fillText('kun', W/2, 980);
+  c.font = '400 38px Jost'; c.fillStyle = '#E9D9C2'; c.fillText(`${fmt(soat)} soat · ${fmt(Math.floor(kun/7))} hafta`, W/2, 1080);
+  heartPath(c, W/2 - 22, 1230, 70); c.strokeStyle = '#C9A96E'; c.lineWidth = 4; c.stroke();
+  heartPath(c, W/2 + 22, 1260, 60); c.stroke();
+  if (ism){ c.fillStyle = '#F6EFE6'; c.font = 'italic 500 88px "Cormorant Garamond"'; c.fillText(ism, W/2, 1460); }
+  c.fillStyle = '#C9A96E'; c.font = '500 30px Jost'; c.letterSpacing = '10px'; c.fillText('@IKKIMIZ', W/2, 1760); c.letterSpacing = '0px';
+  $('#karta').style.display = 'block';
+}
+$('#saqla').onclick = () => $('#karta').toBlob(async b => {
+  const f = new File([b], 'ikkimiz-kunlar.png', {type:'image/png'});
+  if (navigator.canShare && navigator.canShare({files:[f]})) { try { await navigator.share({files:[f], title:'Ikkimiz'}); return } catch(e){} }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'ikkimiz-kunlar.png'; a.click();
+});
+
+// ---- 2. g‘ildirak
+const G = {
+ 1:["Telefonsiz bir soat suhbat","Bir-biringizga qisqa xat","Sevimli qo‘shiqqa raqs","Qo‘l ushlashib sayr","Birinchi uchrashuvni eslash","Bir-biringizni chizish","Kulgili laqab kuni","Yulduzlarga qarab orzu"],
+ 2:["Karaoke kechasi","Yuz ifodasi musobaqasi","«Men hech qachon…» o‘yini","Stol o‘yini","Multfilmni ovozlashtirish","Kulgili reels","Imo-ishora bilan gaplashish","Sehrli fokus"],
+ 3:["Bormagan ko‘chani kashf qilish","Avtobusda oxirgi bekatgacha","Tepalikka chiqish","Suv bo‘yida choy","Shaharda turist bo‘lish","Quyosh chiqishini kutish","Muzeyga borish","Velosiped poygasi"],
+ 4:["Birga palov","Bor narsadan ijodiy taom","«Restoran» o‘yini","Non yopish","Tasodifiy davlat taomi","Ko‘zi bog‘liq ta'm topish","Sirli tushlik qutisi","Kechki choy ochiq havoda"],
+ 5:["Orzular doskasi","Bir-biringizga kitob sovg‘a","Yangi ko‘nikma boshlash","Kapsula xat","Fotosessiya","Birga xayriya","Qo‘shiq bag‘ishlash","Kelajak yubileyini tasavvur"],
+ 6:["10 marta «rahmat»","Eski yozishmalarni o‘qish","Birinchi uchrashuvni takrorlash","Bir xil kiyinish","Yilning mukofotlari","Karikatura chizish","Minnatdorlik xati","Keyingi 6 oy niyatlari"]
+};
+const oy = +params.get('oy');
+const pool = G[oy] || Object.values(G).flat().sort(()=>Math.random()-.5).slice(0,8);
+const W8 = pool.slice(0,8), seg = 360 / W8.length, cols = ['#7A2E3A','#F3EDE6','#B0563F','#F3EDE6','#56664A','#F3EDE6','#A0742B','#F3EDE6'];
+let svg = '';
+W8.forEach((t,i)=>{
+  const a0 = (i*seg - 90) * Math.PI/180, a1 = ((i+1)*seg - 90) * Math.PI/180, r = 100;
+  svg += `<path d="M0 0L${r*Math.cos(a0)} ${r*Math.sin(a0)}A${r} ${r} 0 0 1 ${r*Math.cos(a1)} ${r*Math.sin(a1)}Z" fill="${cols[i%8]}" stroke="#fff" stroke-width="1"/>`;
+  const am = (i+.5)*seg - 90, dark = i%2===0;
+  svg += `<text transform="rotate(${am}) translate(58 0)" font-family="Jost" font-size="7.2" fill="${dark?'#fff':'#2A2422'}" text-anchor="middle" dominant-baseline="middle">${i+1}</text>`;
+});
+svg += '<circle r="16" fill="#fff" stroke="#E4DAD0"/><path transform="translate(-9 -8) scale(.3)" d="M22 40S3.5 29 1.6 17.6C.3 9.8 5.2 3 12.6 3 17 3 20 5.5 22 9.3 24 5.5 27 3 31.4 3c7.4 0 12.3 6.8 11 14.6C40.5 29 22 40 22 40z" fill="#7A2E3A"/>';
+$('#wheel').innerHTML = svg;
+let rot = 0, busy = false;
+$('#aylantir').onclick = () => { if (busy) return; busy = true; $('#gres').textContent = '';
+  const pick = Math.floor(Math.random()*W8.length);
+  rot += 360*5 + (360 - (pick+.5)*seg) - (rot % 360);
+  $('#wheel').style.transform = `rotate(${rot}deg)`;
+  setTimeout(()=>{ $('#gres').textContent = `${pick+1}. ${W8[pick]}`; busy = false }, 4300);
+};
+
+// ---- 3. moslik testi
+const T = [["Tog‘","Dengiz"],["Choy","Qahva"],["Ertalab","Kechqurun"],["Kino","Kitob"],["Uyda dam","Sayohat"],["Shirin","Sho‘r"],["Mushuk","It"],["Yoz","Qish"],["Palov","Lag‘mon"],["Rejali","Tasodifiy"]];
+let st = null;
+function tstep(){
+  const b = $('#tbox');
+  if (st.i < T.length){
+    const [a, c] = T[st.i];
+    b.innerHTML = `<div class="who">${st.p===0?'1-o‘yinchi':'2-o‘yinchi'} · ${st.i+1}/10</div><div class="q">Qaysi biri yaqinroq?</div>
+      <div class="opts"><button data-v="0">${a}</button><button data-v="1">${c}</button></div><div class="bar"><i style="width:${st.i*10}%"></i></div>`;
+    b.querySelectorAll('.opts button').forEach(x=>x.onclick=()=>{ st.ans[st.p].push(+x.dataset.v); st.i++; tstep() });
+  } else if (st.p === 0){
+    b.innerHTML = `<div class="q">Telefonni sherigingizga bering</div><p class="m" style="text-align:center">Javoblaringiz yashirin qoladi.</p><button class="btn" id="t2">Men tayyorman</button>`;
+    $('#t2').onclick = () => { st.p = 1; st.i = 0; tstep() };
+  } else {
+    const m = st.ans[0].filter((v,i)=>v===st.ans[1][i]).length, pct = m*10;
+    const lbl = pct>=80 ? 'Bir jonu bir tan' : pct>=60 ? 'Juda o‘xshashsiz' : pct>=40 ? 'Bir-biringizni to‘ldirasiz' : 'Qarama-qarshilar tortishadi';
+    const diff = T.map((t,i)=>st.ans[0][i]!==st.ans[1][i] ? `${t[0]} / ${t[1]}` : null).filter(Boolean);
+    b.innerHTML = `<div class="big">${pct}%</div><div class="q" style="margin-top:4px">${lbl}</div>
+      ${diff.length?`<p class="m" style="text-align:center">Farq qilgan joylar: ${diff.join(' · ')}. Shu haqda gaplashib oling.</p>`:''}
+      <button class="btn ghost" id="tqayta">Qaytadan</button>`;
+    $('#tqayta').onclick = tbegin;
+  }
+}
+function tbegin(){ st = {p:0, i:0, ans:[[],[]]}; tstep() }
+$('#tstart').onclick = tbegin;
+
+// ---- 4. kompliment
+const K = ["Sen bilan oddiy kun ham bayramga aylanadi.","Kulganingda atrofdagi hamma narsa yorishib ketadi.","Sen mening eng sevimli odatimsan.","Seni ko‘rsam, charchoq o‘z-o‘zidan ketadi.","Sen bilan jim o‘tirish ham yoqimli.","Sening ovozing eng yaxshi musiqa.","Senga o‘xshagan odam dunyoda bitta.","Bugun ham seni o‘ylab jilmaydim.","Sen bilan har qanday yo‘l qisqa.","Sening sabring menga o‘rnak.","Sen meni yaxshiroq odam qilasan.","Ko‘zlaringda uyimni topaman.","Sen bilan kelajakdan qo‘rqmayman.","Eng zo‘r g‘oyalarim sen bilan gaplashganda keladi.","Sening quchog‘ing mening eng xotirjam joyim.","Bugun ham eng chiroylisi sensan.","Sening hazillaring kunimni qutqaradi.","Senga «rahmat» deyishdan hech charchamayman.","Sen tanlagan kino doim yaxshi chiqadi.","Sen bilan choy ham boshqacha ta'mli.","Ismingni eshitsam, yuragim tezlashadi.","Sen mening eng yaxshi do‘stimsan.","Har kuni seni yangidan yaxshi ko‘raman.","Sen borligingga shukr qilaman.","Qo‘lingni ushlasam, hamma narsa joyiga tushadi."];
+let ki = Math.floor(Math.random()*K.length);
+const kshow = () => $('#ktxt').textContent = K[ki];
+kshow(); $('#kyangi').onclick = () => { ki = (ki + 1 + Math.floor(Math.random()*(K.length-1))) % K.length; kshow() };
+$('#kyubor').onclick = () => location.href = 'https://t.me/share/url?url=' + encodeURIComponent('https://zarina-orzimurodovna.vercel.app/ikkimiz/') + '&text=' + encodeURIComponent(K[ki] + ' ♡');
+</script>
+</body>
+</html>
